@@ -1,2 +1,0 @@
-# Gunbatur
-Köy
